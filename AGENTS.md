@@ -122,7 +122,6 @@ Not yet covered:
 
 `.github/workflows/ci.yml` runs:
 - `node --check` on every `src/**/*.mjs` (syntax)
-- (Future) `bun test` once tests are added
 
 ## Boundaries
 
