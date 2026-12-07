@@ -10,7 +10,7 @@ and page registry — the library owns the pipeline, consumers own the auth.
 ```bash
 bun install                        # Install dev deps (playwright included as devDep)
 bunx playwright install chromium   # Install Chromium (required post-install)
-bun test                           # Run tests (node --test src/**/*.test.mjs)
+bun run test                       # Run tests (package script: node --test "src/**/*.test.mjs")
 node --check src/**/*.mjs          # Syntax check (CI gate)
 node -e "import('./src/index.mjs').then(m => console.log(Object.keys(m)))"
                                    # Import smoke test (CI gate)
